@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF6EC"/>
+      <stop offset="45%" stop-color="#F4B9C6"/>
+      <stop offset="100%" stop-color="#6E9E68"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0C674"/>
+      <stop offset="100%" stop-color="#D9A441"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFFDF9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFDF9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+
+  <!-- soft bokeh circles -->
+  <circle cx="220" cy="180" r="120" fill="#FFFDF9" opacity="0.18"/>
+  <circle cx="1400" cy="760" r="180" fill="#4F7F52" opacity="0.14"/>
+  <circle cx="1250" cy="150" r="70" fill="#F0C674" opacity="0.25"/>
+
+  <!-- stacked spa stones bottom left -->
+  <g transform="translate(120,760)">
+    <ellipse cx="70" cy="150" rx="95" ry="30" fill="url(#stone)" opacity="0.9"/>
+    <ellipse cx="60" cy="105" rx="70" ry="24" fill="url(#stone)" opacity="0.85"/>
+    <ellipse cx="80" cy="65" rx="46" ry="17" fill="url(#stone)" opacity="0.9"/>
+  </g>
+
+  <!-- steam curls above stones -->
+  <g fill="none" stroke="#FFFDF9" stroke-width="6" stroke-linecap="round" opacity="0.5">
+    <path d="M170 740 C150 690 200 660 180 610 C160 560 210 530 195 480"/>
+    <path d="M220 750 C240 705 195 670 215 620"/>
+  </g>
+
+  <!-- lotus flower motif, right side -->
+  <g transform="translate(1230,560)">
+    <g fill="#F4B9C6" opacity="0.9">
+      <path d="M0 0 C -70 -30 -90 -110 0 -160 C 90 -110 70 -30 0 0 Z"/>
+      <path d="M0 0 C -40 10 -110 0 -140 70 C -70 100 -10 60 0 0 Z" opacity="0.85"/>
+      <path d="M0 0 C 40 10 110 0 140 70 C 70 100 10 60 0 0 Z" opacity="0.85"/>
+    </g>
+    <circle cx="0" cy="-10" r="22" fill="#D9A441"/>
+  </g>
+
+  <!-- bamboo stalks, far right -->
+  <g stroke="#4F7F52" stroke-width="14" stroke-linecap="round" opacity="0.55">
+    <line x1="1480" y1="1000" x2="1480" y2="520"/>
+    <line x1="1520" y1="1000" x2="1520" y2="460"/>
+    <line x1="1440" y1="1000" x2="1440" y2="580"/>
+  </g>
+  <g stroke="#365B39" stroke-width="4" opacity="0.55">
+    <line x1="1465" y1="640" x2="1495" y2="640"/>
+    <line x1="1465" y1="760" x2="1495" y2="760"/>
+    <line x1="1505" y1="580" x2="1535" y2="580"/>
+    <line x1="1505" y1="700" x2="1535" y2="700"/>
+  </g>
+
+  <!-- leaf branch, upper area -->
+  <g transform="translate(980,120) rotate(18)" fill="#6E9E68" opacity="0.55">
+    <ellipse cx="0" cy="0" rx="60" ry="24"/>
+    <ellipse cx="70" cy="-20" rx="50" ry="20"/>
+    <ellipse cx="130" cy="-50" rx="42" ry="17"/>
+  </g>
+
+  <!-- ===== Brand wordmark baked into artwork ===== -->
+  <text x="800" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="150" fill="#3E5C3B" opacity="0.94" letter-spacing="4">AYORA</text>
+  <text x="800" y="545" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#2B2B22" opacity="0.85" letter-spacing="18">WELLNESS SPA</text>
+  <line x1="620" y1="580" x2="980" y2="580" stroke="#D9A441" stroke-width="3" opacity="0.8"/>
+</svg>
